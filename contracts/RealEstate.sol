@@ -4,7 +4,7 @@ pragma solidity ^0.8.0;
  import "@openzeppelin/contracts/utils/Counters.sol";
  import "@openzeppelin/contracts/token/ERC721/extensions/ERC721URIStorage.sol";
 
-abstract contract RealEstate is ERC721URIStorage {
+ contract RealEstate is ERC721URIStorage {
    using Counters for Counters.Counter;
    Counters.Counter private _tokenIds;
 
